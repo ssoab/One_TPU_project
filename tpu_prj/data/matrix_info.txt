@@ -1,0 +1,165 @@
+// 矩阵信息: [精度模式, 矩阵维度, 矩阵类型, 起始地址(32位单元), 大小(32位单元)]
+// PM_INT4_ALL, m8n32k16, A矩阵: 起始地址=0, 大小=16
+// PM_INT4_ALL, m8n32k16, B矩阵: 起始地址=16, 大小=64
+// PM_INT4_ALL, m8n32k16, C矩阵: 起始地址=80, 大小=32
+// PM_INT4_ALL, m16n16k16, A矩阵: 起始地址=112, 大小=32
+// PM_INT4_ALL, m16n16k16, B矩阵: 起始地址=144, 大小=32
+// PM_INT4_ALL, m16n16k16, C矩阵: 起始地址=176, 大小=32
+// PM_INT4_ALL, m32n8k16, A矩阵: 起始地址=208, 大小=64
+// PM_INT4_ALL, m32n8k16, B矩阵: 起始地址=272, 大小=16
+// PM_INT4_ALL, m32n8k16, C矩阵: 起始地址=288, 大小=32
+// PM_INT8_ALL, m8n32k16, A矩阵: 起始地址=320, 大小=32
+// PM_INT8_ALL, m8n32k16, B矩阵: 起始地址=352, 大小=128
+// PM_INT8_ALL, m8n32k16, C矩阵: 起始地址=480, 大小=64
+// PM_INT8_ALL, m16n16k16, A矩阵: 起始地址=544, 大小=64
+// PM_INT8_ALL, m16n16k16, B矩阵: 起始地址=608, 大小=64
+// PM_INT8_ALL, m16n16k16, C矩阵: 起始地址=672, 大小=64
+// PM_INT8_ALL, m32n8k16, A矩阵: 起始地址=736, 大小=128
+// PM_INT8_ALL, m32n8k16, B矩阵: 起始地址=864, 大小=32
+// PM_INT8_ALL, m32n8k16, C矩阵: 起始地址=896, 大小=64
+// PM_INT4_INT32, m8n32k16, A矩阵: 起始地址=960, 大小=16
+// PM_INT4_INT32, m8n32k16, B矩阵: 起始地址=976, 大小=64
+// PM_INT4_INT32, m8n32k16, C矩阵: 起始地址=1040, 大小=256
+// PM_INT4_INT32, m16n16k16, A矩阵: 起始地址=1296, 大小=32
+// PM_INT4_INT32, m16n16k16, B矩阵: 起始地址=1328, 大小=32
+// PM_INT4_INT32, m16n16k16, C矩阵: 起始地址=1360, 大小=256
+// PM_INT4_INT32, m32n8k16, A矩阵: 起始地址=1616, 大小=64
+// PM_INT4_INT32, m32n8k16, B矩阵: 起始地址=1680, 大小=16
+// PM_INT4_INT32, m32n8k16, C矩阵: 起始地址=1696, 大小=256
+// PM_INT8_INT32, m8n32k16, A矩阵: 起始地址=1952, 大小=32
+// PM_INT8_INT32, m8n32k16, B矩阵: 起始地址=1984, 大小=128
+// PM_INT8_INT32, m8n32k16, C矩阵: 起始地址=2112, 大小=256
+// PM_INT8_INT32, m16n16k16, A矩阵: 起始地址=2368, 大小=64
+// PM_INT8_INT32, m16n16k16, B矩阵: 起始地址=2432, 大小=64
+// PM_INT8_INT32, m16n16k16, C矩阵: 起始地址=2496, 大小=256
+// PM_INT8_INT32, m32n8k16, A矩阵: 起始地址=2752, 大小=128
+// PM_INT8_INT32, m32n8k16, B矩阵: 起始地址=2880, 大小=32
+// PM_INT8_INT32, m32n8k16, C矩阵: 起始地址=2912, 大小=256
+// PM_FP16_ALL, m8n32k16, A矩阵: 起始地址=3168, 大小=64
+// PM_FP16_ALL, m8n32k16, B矩阵: 起始地址=3232, 大小=256
+// PM_FP16_ALL, m8n32k16, C矩阵: 起始地址=3488, 大小=128
+// PM_FP16_ALL, m16n16k16, A矩阵: 起始地址=3616, 大小=128
+// PM_FP16_ALL, m16n16k16, B矩阵: 起始地址=3744, 大小=128
+// PM_FP16_ALL, m16n16k16, C矩阵: 起始地址=3872, 大小=128
+// PM_FP16_ALL, m32n8k16, A矩阵: 起始地址=4000, 大小=256
+// PM_FP16_ALL, m32n8k16, B矩阵: 起始地址=4256, 大小=64
+// PM_FP16_ALL, m32n8k16, C矩阵: 起始地址=4320, 大小=128
+// PM_FP32_ALL, m8n32k16, A矩阵: 起始地址=4448, 大小=128
+// PM_FP32_ALL, m8n32k16, B矩阵: 起始地址=4576, 大小=512
+// PM_FP32_ALL, m8n32k16, C矩阵: 起始地址=5088, 大小=256
+// PM_FP32_ALL, m16n16k16, A矩阵: 起始地址=5344, 大小=256
+// PM_FP32_ALL, m16n16k16, B矩阵: 起始地址=5600, 大小=256
+// PM_FP32_ALL, m16n16k16, C矩阵: 起始地址=5856, 大小=256
+// PM_FP32_ALL, m32n8k16, A矩阵: 起始地址=6112, 大小=512
+// PM_FP32_ALL, m32n8k16, B矩阵: 起始地址=6624, 大小=128
+// PM_FP32_ALL, m32n8k16, C矩阵: 起始地址=6752, 大小=256
+
+// 矩阵地址和大小参数
+localparam PARAM_PM_INT4_ALL_m8n32k16_A_ADDR = 0;
+localparam PARAM_PM_INT4_ALL_m8n32k16_A_SIZE = 16;
+localparam PARAM_PM_INT4_ALL_m8n32k16_B_ADDR = 16;
+localparam PARAM_PM_INT4_ALL_m8n32k16_B_SIZE = 64;
+localparam PARAM_PM_INT4_ALL_m8n32k16_C_ADDR = 80;
+localparam PARAM_PM_INT4_ALL_m8n32k16_C_SIZE = 32;
+localparam PARAM_PM_INT4_ALL_m16n16k16_A_ADDR = 112;
+localparam PARAM_PM_INT4_ALL_m16n16k16_A_SIZE = 32;
+localparam PARAM_PM_INT4_ALL_m16n16k16_B_ADDR = 144;
+localparam PARAM_PM_INT4_ALL_m16n16k16_B_SIZE = 32;
+localparam PARAM_PM_INT4_ALL_m16n16k16_C_ADDR = 176;
+localparam PARAM_PM_INT4_ALL_m16n16k16_C_SIZE = 32;
+localparam PARAM_PM_INT4_ALL_m32n8k16_A_ADDR = 208;
+localparam PARAM_PM_INT4_ALL_m32n8k16_A_SIZE = 64;
+localparam PARAM_PM_INT4_ALL_m32n8k16_B_ADDR = 272;
+localparam PARAM_PM_INT4_ALL_m32n8k16_B_SIZE = 16;
+localparam PARAM_PM_INT4_ALL_m32n8k16_C_ADDR = 288;
+localparam PARAM_PM_INT4_ALL_m32n8k16_C_SIZE = 32;
+localparam PARAM_PM_INT8_ALL_m8n32k16_A_ADDR = 320;
+localparam PARAM_PM_INT8_ALL_m8n32k16_A_SIZE = 32;
+localparam PARAM_PM_INT8_ALL_m8n32k16_B_ADDR = 352;
+localparam PARAM_PM_INT8_ALL_m8n32k16_B_SIZE = 128;
+localparam PARAM_PM_INT8_ALL_m8n32k16_C_ADDR = 480;
+localparam PARAM_PM_INT8_ALL_m8n32k16_C_SIZE = 64;
+localparam PARAM_PM_INT8_ALL_m16n16k16_A_ADDR = 544;
+localparam PARAM_PM_INT8_ALL_m16n16k16_A_SIZE = 64;
+localparam PARAM_PM_INT8_ALL_m16n16k16_B_ADDR = 608;
+localparam PARAM_PM_INT8_ALL_m16n16k16_B_SIZE = 64;
+localparam PARAM_PM_INT8_ALL_m16n16k16_C_ADDR = 672;
+localparam PARAM_PM_INT8_ALL_m16n16k16_C_SIZE = 64;
+localparam PARAM_PM_INT8_ALL_m32n8k16_A_ADDR = 736;
+localparam PARAM_PM_INT8_ALL_m32n8k16_A_SIZE = 128;
+localparam PARAM_PM_INT8_ALL_m32n8k16_B_ADDR = 864;
+localparam PARAM_PM_INT8_ALL_m32n8k16_B_SIZE = 32;
+localparam PARAM_PM_INT8_ALL_m32n8k16_C_ADDR = 896;
+localparam PARAM_PM_INT8_ALL_m32n8k16_C_SIZE = 64;
+localparam PARAM_PM_INT4_INT32_m8n32k16_A_ADDR = 960;
+localparam PARAM_PM_INT4_INT32_m8n32k16_A_SIZE = 16;
+localparam PARAM_PM_INT4_INT32_m8n32k16_B_ADDR = 976;
+localparam PARAM_PM_INT4_INT32_m8n32k16_B_SIZE = 64;
+localparam PARAM_PM_INT4_INT32_m8n32k16_C_ADDR = 1040;
+localparam PARAM_PM_INT4_INT32_m8n32k16_C_SIZE = 256;
+localparam PARAM_PM_INT4_INT32_m16n16k16_A_ADDR = 1296;
+localparam PARAM_PM_INT4_INT32_m16n16k16_A_SIZE = 32;
+localparam PARAM_PM_INT4_INT32_m16n16k16_B_ADDR = 1328;
+localparam PARAM_PM_INT4_INT32_m16n16k16_B_SIZE = 32;
+localparam PARAM_PM_INT4_INT32_m16n16k16_C_ADDR = 1360;
+localparam PARAM_PM_INT4_INT32_m16n16k16_C_SIZE = 256;
+localparam PARAM_PM_INT4_INT32_m32n8k16_A_ADDR = 1616;
+localparam PARAM_PM_INT4_INT32_m32n8k16_A_SIZE = 64;
+localparam PARAM_PM_INT4_INT32_m32n8k16_B_ADDR = 1680;
+localparam PARAM_PM_INT4_INT32_m32n8k16_B_SIZE = 16;
+localparam PARAM_PM_INT4_INT32_m32n8k16_C_ADDR = 1696;
+localparam PARAM_PM_INT4_INT32_m32n8k16_C_SIZE = 256;
+localparam PARAM_PM_INT8_INT32_m8n32k16_A_ADDR = 1952;
+localparam PARAM_PM_INT8_INT32_m8n32k16_A_SIZE = 32;
+localparam PARAM_PM_INT8_INT32_m8n32k16_B_ADDR = 1984;
+localparam PARAM_PM_INT8_INT32_m8n32k16_B_SIZE = 128;
+localparam PARAM_PM_INT8_INT32_m8n32k16_C_ADDR = 2112;
+localparam PARAM_PM_INT8_INT32_m8n32k16_C_SIZE = 256;
+localparam PARAM_PM_INT8_INT32_m16n16k16_A_ADDR = 2368;
+localparam PARAM_PM_INT8_INT32_m16n16k16_A_SIZE = 64;
+localparam PARAM_PM_INT8_INT32_m16n16k16_B_ADDR = 2432;
+localparam PARAM_PM_INT8_INT32_m16n16k16_B_SIZE = 64;
+localparam PARAM_PM_INT8_INT32_m16n16k16_C_ADDR = 2496;
+localparam PARAM_PM_INT8_INT32_m16n16k16_C_SIZE = 256;
+localparam PARAM_PM_INT8_INT32_m32n8k16_A_ADDR = 2752;
+localparam PARAM_PM_INT8_INT32_m32n8k16_A_SIZE = 128;
+localparam PARAM_PM_INT8_INT32_m32n8k16_B_ADDR = 2880;
+localparam PARAM_PM_INT8_INT32_m32n8k16_B_SIZE = 32;
+localparam PARAM_PM_INT8_INT32_m32n8k16_C_ADDR = 2912;
+localparam PARAM_PM_INT8_INT32_m32n8k16_C_SIZE = 256;
+localparam PARAM_PM_FP16_ALL_m8n32k16_A_ADDR = 3168;
+localparam PARAM_PM_FP16_ALL_m8n32k16_A_SIZE = 64;
+localparam PARAM_PM_FP16_ALL_m8n32k16_B_ADDR = 3232;
+localparam PARAM_PM_FP16_ALL_m8n32k16_B_SIZE = 256;
+localparam PARAM_PM_FP16_ALL_m8n32k16_C_ADDR = 3488;
+localparam PARAM_PM_FP16_ALL_m8n32k16_C_SIZE = 128;
+localparam PARAM_PM_FP16_ALL_m16n16k16_A_ADDR = 3616;
+localparam PARAM_PM_FP16_ALL_m16n16k16_A_SIZE = 128;
+localparam PARAM_PM_FP16_ALL_m16n16k16_B_ADDR = 3744;
+localparam PARAM_PM_FP16_ALL_m16n16k16_B_SIZE = 128;
+localparam PARAM_PM_FP16_ALL_m16n16k16_C_ADDR = 3872;
+localparam PARAM_PM_FP16_ALL_m16n16k16_C_SIZE = 128;
+localparam PARAM_PM_FP16_ALL_m32n8k16_A_ADDR = 4000;
+localparam PARAM_PM_FP16_ALL_m32n8k16_A_SIZE = 256;
+localparam PARAM_PM_FP16_ALL_m32n8k16_B_ADDR = 4256;
+localparam PARAM_PM_FP16_ALL_m32n8k16_B_SIZE = 64;
+localparam PARAM_PM_FP16_ALL_m32n8k16_C_ADDR = 4320;
+localparam PARAM_PM_FP16_ALL_m32n8k16_C_SIZE = 128;
+localparam PARAM_PM_FP32_ALL_m8n32k16_A_ADDR = 4448;
+localparam PARAM_PM_FP32_ALL_m8n32k16_A_SIZE = 128;
+localparam PARAM_PM_FP32_ALL_m8n32k16_B_ADDR = 4576;
+localparam PARAM_PM_FP32_ALL_m8n32k16_B_SIZE = 512;
+localparam PARAM_PM_FP32_ALL_m8n32k16_C_ADDR = 5088;
+localparam PARAM_PM_FP32_ALL_m8n32k16_C_SIZE = 256;
+localparam PARAM_PM_FP32_ALL_m16n16k16_A_ADDR = 5344;
+localparam PARAM_PM_FP32_ALL_m16n16k16_A_SIZE = 256;
+localparam PARAM_PM_FP32_ALL_m16n16k16_B_ADDR = 5600;
+localparam PARAM_PM_FP32_ALL_m16n16k16_B_SIZE = 256;
+localparam PARAM_PM_FP32_ALL_m16n16k16_C_ADDR = 5856;
+localparam PARAM_PM_FP32_ALL_m16n16k16_C_SIZE = 256;
+localparam PARAM_PM_FP32_ALL_m32n8k16_A_ADDR = 6112;
+localparam PARAM_PM_FP32_ALL_m32n8k16_A_SIZE = 512;
+localparam PARAM_PM_FP32_ALL_m32n8k16_B_ADDR = 6624;
+localparam PARAM_PM_FP32_ALL_m32n8k16_B_SIZE = 128;
+localparam PARAM_PM_FP32_ALL_m32n8k16_C_ADDR = 6752;
+localparam PARAM_PM_FP32_ALL_m32n8k16_C_SIZE = 256;
